@@ -13,6 +13,9 @@ from daq_config_server.models.feature_settings.hyperion_feature_settings import 
 from daq_config_server.models.feature_settings.i04_feature_settings import (
     I04FeatureSettings,
 )
+from daq_config_server.models.i15_1.beamline_parameters import (
+    BeamlineParameters as I151BeamlineParameters,
+)
 from daq_config_server.models.i15_1.collection_specification import (
     CollectionSpecification,
 )
@@ -66,6 +69,7 @@ CONVERTER_FUNCS: dict[str, Converter] = {
     "XpdfCrystalLookupTable": XpdfCrystalLookupTable.from_contents,
     "CollectionSpecification": CollectionSpecification.from_lut,
     "QueueParameters": QueueParameters.from_toml,
+    "I151BeamlineParameters": I151BeamlineParameters.from_toml,
 }
 
 
