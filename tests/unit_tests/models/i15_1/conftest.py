@@ -20,3 +20,6 @@ class TestI151DataPaths:
     )
     STANDARDS_PUCK = TEST_I15_1_DATA_DIR_PATH.joinpath("test_standards_puck.json")
     QUEUE_PARAMETERS = TEST_I15_1_DATA_DIR_PATH.joinpath("test_queue_parameters.toml")
+    BEAMLINE_PARAMETERS = TEST_I15_1_DATA_DIR_PATH.joinpath(
+        "test_beamline_parameters.toml"
+    )

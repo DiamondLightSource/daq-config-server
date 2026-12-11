@@ -1,0 +1,4 @@
+# How long to wait for beam before sending alert and how long to wait once beam is healthy before continuing plan
+[wait_for_beam_params]
+time_before_alert_s = 60
+wait_after_beam_return_s = 300
