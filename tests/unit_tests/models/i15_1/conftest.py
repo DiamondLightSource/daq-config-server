@@ -23,3 +23,6 @@ class TestI151DataPaths:
         "test_temperature_calibration.txt"
     )
     QUEUE_PARAMETERS = TEST_I15_1_DATA_DIR_PATH.joinpath("test_queue_parameters.toml")
+    BEAMLINE_PARAMETERS = TEST_I15_1_DATA_DIR_PATH.joinpath(
+        "test_beamline_parameters.toml"
+    )
