@@ -9,6 +9,8 @@ class WaitForBeamParameters(ConfigModel):
 
 
 class BeamlineParameters(ConfigModel):
+    blower_mounted: bool
+    cobra_mounted: bool
     wait_for_beam_params: WaitForBeamParameters
 
     @classmethod
